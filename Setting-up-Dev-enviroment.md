@@ -1,4 +1,3 @@
-# How the setup this project
 ## 1. Install python
 If you haven already install python [3.8.5](https://www.python.org/downloads/release/python-385/)
 
